@@ -119,8 +119,8 @@
 - Разрабатываю платформу для проведения контестов и автопроверки решений (замена легаси-системы в вузе) с изолированным запуском кода через go-judge и реалтайм-обновлениями по WebSockets.
 - Спроектировал бэкенд на Go по подходу Schema-First (OpenAPI + кодогенерация ogen), со слоистой архитектурой и многоуровневой ролевой моделью доступа (RBAC для организаций, команд и контестов).
 - Реализовал слой данных на PostgreSQL (pgx, sqlc, миграции goose), кэширование в Valkey/Redis, хранение тестов и артефактов в S3 (SeaweedFS) и интеграционные тесты на Testcontainers.
-- Настроил командную разработку (4 человека): golangci-lint, код-ревью, CI/CD и сборку кроссплатформенного CLI (Cobra, GoReleaser).
-- *Стек:* Go, OpenAPI (ogen), WebSockets, PostgreSQL, pgx, sqlc, goose, Valkey/Redis, S3 (SeaweedFS), Testcontainers, Docker.
+- Настроил командную разработку (4 человека): golangci-lint, код-ревью, CI/CD; реализовал API-ключи, MCP-сервер и кроссплатформенный CLI (Cobra, GoReleaser).
+- *Стек:* Go, OpenAPI (ogen), MCP, WebSockets, PostgreSQL, pgx, sqlc, goose, Valkey/Redis, S3 (SeaweedFS), Testcontainers, Docker.
 
 #v(4pt)
 #grid(
