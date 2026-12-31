@@ -95,9 +95,9 @@
   columns: (auto, 1fr),
   column-gutter: 8pt,
   row-gutter: 3.5pt,
-  [*Go & Backend:*], [Go (1.20+, concurrency, goroutines, channels, context), REST API, gRPC, WebSockets, Fiber, `pgx`, `sqlc`],
-  [*БД & Брокеры:*], [PostgreSQL (SQL, миграции, индексы, транзакции), Redis, RabbitMQ, NATS, S3 (SeaweedFS)],
-  [*Инфраструктура:*], [Docker, Linux, Git, CI/CD (GitHub Actions), Taskfile],
+  [*Go & Backend:*], [Go (concurrency, goroutines, channels, context), REST API, OpenAPI (ogen), gRPC, WebSockets, Fiber, pgx, sqlc, goose],
+  [*БД & Брокеры:*], [PostgreSQL (SQL, миграции, индексы, транзакции), Redis / Valkey, S3 (SeaweedFS), RabbitMQ, NATS],
+  [*Инфраструктура & Тесты:*], [Docker, Testcontainers, testify, golangci-lint, GoReleaser, Linux, Git, CI/CD (GitHub Actions), Taskfile],
   [*Другие языки:*], [Python (FastAPI, AsyncIO), C/C++ (олимпиадное программирование), базовый TypeScript],
 )
 
@@ -116,11 +116,11 @@
   text(fill: rgb("#4b5563"), weight: "medium", "2024 — н. в."),
 )
 #v(1.5pt)
-- Разрабатываю платформу для проведения контестов и автопроверки решений (замена легаси-системы в вузе) с валидацией пользовательского кода в изолированной среде.
-- Спроектировал бэкенд на Go со слоистой архитектурой, REST API и многоуровневой ролевой моделью доступа (RBAC для организаций, команд и контестов).
-- Реализовал схему БД, миграции и SQL-слой в PostgreSQL (`pgx`, `sqlc`), кэширование в Redis и контейнеризацию в Docker.
-- Организовал командную разработку (4 человека): код-ревью, линтеры, CI и релизный процесс; проект победил на проектных конкурсах ИТМО и Центрального Университета (2025).
-- *Стек:* Go, PostgreSQL, Redis, Docker, REST API, `pgx`, `sqlc`.
+- Разрабатываю платформу для проведения контестов и автопроверки решений (замена легаси-системы в вузе) с изолированным запуском кода через go-judge и реалтайм-обновлениями по WebSockets.
+- Спроектировал бэкенд на Go по подходу Schema-First (OpenAPI + кодогенерация ogen), со слоистой архитектурой и многоуровневой ролевой моделью доступа (RBAC для организаций, команд и контестов).
+- Реализовал слой данных на PostgreSQL (pgx, sqlc, миграции goose), кэширование в Valkey/Redis, хранение тестов и артефактов в S3 (SeaweedFS) и интеграционные тесты на Testcontainers.
+- Настроил командную разработку (4 человека): golangci-lint, код-ревью, CI/CD и сборку кроссплатформенного CLI (Cobra, GoReleaser).
+- *Стек:* Go, OpenAPI (ogen), WebSockets, PostgreSQL, pgx, sqlc, goose, Valkey/Redis, S3 (SeaweedFS), Testcontainers, Docker.
 
 #v(4pt)
 #exp-header("RDTI", "Пермь", "Разработчик (Go)", "2023")
