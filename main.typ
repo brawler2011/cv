@@ -77,7 +77,7 @@
   #v(3.5pt)
   #block(width: 98%)[
     #text(8.6pt, fill: rgb("#374151"))[
-      Студент 2 курса ИТМО («Компьютерные технологии»), специализируюсь на бэкенд-разработке на Go. Проектирую веб-сервисы и REST/gRPC API, работаю с PostgreSQL, Redis, брокерами сообщений и Docker. Участник заключительного этапа ВКОШП, призёр хакатонов Авито и Нонтон/SberTech.
+      Студент 2 курса ИТМО («Компьютерные технологии»), специализируюсь на бэкенд-разработке на Go. Проектирую веб-сервисы и REST/gRPC API, работаю с PostgreSQL, Redis, брокерами сообщений и Docker. Контрибьютор ядра Linux (mainline), финалист ВКОШП, призёр хакатонов Авито и Нонтон/SberTech.
     ]
   ]
 ]
@@ -98,7 +98,7 @@
   [*Go & Backend:*], [Go (concurrency, goroutines, channels, context), REST API, OpenAPI (ogen), gRPC, WebSockets, Fiber, pgx, sqlc, goose],
   [*БД & Брокеры:*], [PostgreSQL (SQL, миграции, индексы, транзакции), Redis / Valkey, S3 (SeaweedFS), RabbitMQ, NATS],
   [*Инфраструктура & Тесты:*], [Docker, Testcontainers, testify, golangci-lint, GoReleaser, Linux, Git, CI/CD (GitHub Actions), Taskfile],
-  [*Другие языки:*], [Python (FastAPI, AsyncIO), C/C++ (олимпиадное программирование), базовый TypeScript],
+  [*Другие языки:*], [Python (FastAPI, AsyncIO), C/C++ (Linux kernel, олимпиадное программирование), базовый TypeScript],
 )
 
 // ---------- ПРОЕКТЫ И ПРАКТИЧЕСКИЙ ОПЫТ ----------
@@ -121,6 +121,21 @@
 - Реализовал слой данных на PostgreSQL (pgx, sqlc, миграции goose), кэширование в Valkey/Redis, хранение тестов и артефактов в S3 (SeaweedFS) и интеграционные тесты на Testcontainers.
 - Настроил командную разработку (4 человека): golangci-lint, код-ревью, CI/CD и сборку кроссплатформенного CLI (Cobra, GoReleaser).
 - *Стек:* Go, OpenAPI (ogen), WebSockets, PostgreSQL, pgx, sqlc, goose, Valkey/Redis, S3 (SeaweedFS), Testcontainers, Docker.
+
+#v(4pt)
+#grid(
+  columns: (1fr, auto),
+  align: (left, right),
+  [
+    *Linux Kernel* — Open Source (mainline) |
+    #link("https://github.com/torvalds/linux/commits?author=brawler2011")[github.com/torvalds/linux] \
+    #text(style: "italic", fill: rgb("#374151"))[Контрибьютор (C, netdev, platform/x86)]
+  ],
+  text(fill: rgb("#4b5563"), weight: "medium", "Дек 2026 — н. в."),
+)
+#v(1.5pt)
+- Исправил race condition (NULL pointer dereference, репорт syzbot) в сетевой подсистеме PPP при конкурентном отключении и переподключении канала (локи, RCU, `synchronize_net()` — принято в `netdev`).
+- Внёс 5 патчей в драйвер `asus-wmi` (`platform/x86`): восстановление лимита заряда батареи и LED микрофона после гибернации S4, переключение профилей питания и рефакторинг PM-коллбэков.
 
 #v(4pt)
 #exp-header("RDTI", "Пермь", "Разработчик (Go)", "2023")
